@@ -1,3 +1,4 @@
+imprt os
 # -*- coding: utf-8 -*-
 """OPTINET.
 
@@ -613,4 +614,4 @@ with gr.Blocks(theme=gr.themes.Soft(
 
     )
 
-app.launch(share=True)
+app.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT","10000")))
